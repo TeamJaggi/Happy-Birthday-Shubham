@@ -1,0 +1,1466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shubham's Birthday Celebration 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+  :root {
+    --primary: #6366f1;
+    --primary-dark: #4f46e5;
+    --secondary: #ec4899;
+    --accent: #14b8a6;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --gray: #64748b;
+    --success: #10b981;
+    --warning: #f59e0b;
+    --gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --card-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Inter", sans-serif;
+    background: var(--light);
+    color: var(--dark);
+    overflow-x: hidden;
+    line-height: 1.6;
+  }
+
+  /* Smooth Scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: var(--light);
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 5px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-dark);
+  }
+
+  /* Navigation */
+  nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    padding: 1rem 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+  }
+  
+  nav.scrolled {
+    padding: 0.5rem 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    background: var(--gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 500;
+    transition: color 0.3s ease;
+    position: relative;
+  }
+  
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--primary);
+    transition: width 0.3s ease;
+  }
+  
+  .nav-links a:hover::after {
+    width: 100%;
+  }
+  
+  .nav-links a:hover {
+    color: var(--primary);
+  }
+  
+  .mobile-menu {
+    display: none;
+    flex-direction: column;
+    gap: 0.25rem;
+    cursor: pointer;
+  }
+  
+  .mobile-menu span {
+    width: 25px;
+    height: 3px;
+    background: var(--dark);
+    transition: all 0.3s ease;
+  }
+  
+  /* Hero Section */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    overflow: hidden;
+    margin-top: 60px;
+  }
+  
+  .hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.1;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  
+  .hero-content {
+    text-align: center;
+    color: white;
+    z-index: 2;
+    padding: 2rem;
+    animation: fadeInUp 1s ease-out;
+  }
+  
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .hero-title {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: 900;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+  }
+  
+  .hero-subtitle {
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-weight: 300;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+  }
+  
+  .hero-date {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 0.75rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 500;
+    margin-bottom: 2rem;
+  }
+  
+  .hero-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .btn {
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .btn-primary {
+    background: white;
+    color: var(--primary);
+  }
+  
+  .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  .btn-secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+  }
+  
+  .btn-secondary:hover {
+    background: white;
+    color: var(--primary);
+  }
+  
+  /* Floating Elements */
+  .floating-element {
+    position: absolute;
+    animation: float 6s ease-in-out infinite;
+    opacity: 0.7;
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+  
+  .floating-1 {
+    top: 20%;
+    left: 10%;
+    font-size: 3rem;
+    animation-delay: 0s;
+  }
+  
+  .floating-2 {
+    top: 60%;
+    right: 10%;
+    font-size: 2.5rem;
+    animation-delay: 1s;
+  }
+  
+  .floating-3 {
+    bottom: 20%;
+    left: 15%;
+    font-size: 2rem;
+    animation-delay: 2s;
+  }
+  
+  /* Section Styles */
+  section {
+    padding: 5rem 0;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+  
+  .section-header {
+    text-align: center;
+    margin-bottom: 3rem;
+  }
+  
+  .section-title {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 1rem;
+  }
+  
+  .section-subtitle {
+    font-size: 1.2rem;
+    color: var(--gray);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .countdown-item {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 2rem 1rem;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+  }
+  
+  .countdown-item:hover {
+    transform: translateY(-10px);
+  }
+  
+  .countdown-value {
+    font-size: 3rem;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 0.5rem;
+  }
+  
+  .countdown-label {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    opacity: 0.8;
+  }
+  
+  
+  /* Gallery Section */
+  .gallery {
+    background: var(--light);
+  }
+  
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+  
+  .gallery-item {
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    height: 300px;
+  }
+  
+  .gallery-item:hover {
+    transform: translateY(-10px);
+  }
+  
+  .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+  
+  .gallery-item:hover img {
+    transform: scale(1.1);
+  }
+  
+  .gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 50%);
+    display: flex;
+    align-items: flex-end;
+    padding: 1.5rem;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+  
+  .gallery-item:hover .gallery-overlay {
+    opacity: 1;
+  }
+  
+  .gallery-caption {
+    color: white;
+    font-weight: 500;
+  }
+  
+  .gallery-upload {
+    background: var(--gradient);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .gallery-upload:hover {
+    transform: scale(1.05);
+  }
+  
+  .gallery-upload i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Lightbox */
+  .lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 2000;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .lightbox.active {
+    display: flex;
+  }
+  
+  .lightbox-content {
+    max-width: 90%;
+    max-height: 90%;
+    position: relative;
+  }
+  
+  .lightbox-content img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+  
+  .lightbox-close {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+  
+  .lightbox-close:hover {
+    transform: rotate(90deg);
+  }
+  
+  /* Messages Section */
+  .messages {
+    background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  }
+  
+  .message-form {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+    max-width: 600px;
+    margin: 0 auto 3rem;
+  }
+  
+  .form-group {
+    margin-bottom: 1.5rem;
+  }
+  
+  .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: var(--dark);
+  }
+  
+  .form-group input,
+  .form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+  
+  .form-group input:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary);
+  }
+  
+  .form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+  
+  .messages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+  
+  .message-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: var(--card-shadow);
+    transition: transform 0.3s ease;
+  }
+  
+  .message-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .message-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  
+  .message-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--gradient);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    margin-right: 1rem;
+  }
+  
+  .message-info {
+    flex: 1;
+  }
+  
+  .message-name {
+    font-weight: 600;
+    color: var(--dark);
+  }
+  
+  .message-time {
+    font-size: 0.875rem;
+    color: var(--gray);
+  }
+  
+  .message-content {
+    color: var(--gray);
+    line-height: 1.6;
+  }
+  
+  /* Quiz Section */
+  .quiz {
+    background: var(--light);
+  }
+  
+  .quiz-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: var(--card-shadow);
+  }
+  
+  .quiz-question {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    color: var(--dark);
+  }
+  
+  .quiz-options {
+    display: grid;
+    gap: 1rem;
+  }
+  
+  .quiz-option {
+    padding: 1rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  
+  .quiz-option:hover {
+    border-color: var(--primary);
+    background: rgba(99, 102, 241, 0.05);
+  }
+  
+  .quiz-option.selected {
+    border-color: var(--primary);
+    background: rgba(99, 102, 241, 0.1);
+  }
+  
+  .quiz-option.correct {
+    border-color: var(--success);
+    background: rgba(16, 185, 129, 0.1);
+  }
+  
+  .quiz-option.incorrect {
+    border-color: var(--secondary);
+    background: rgba(236, 72, 153, 0.1);
+  }
+  
+  .quiz-option-letter {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+  }
+  
+  .quiz-progress {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .quiz-score {
+    font-weight: 600;
+    color: var(--primary);
+  }
+  
+  .quiz-next {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .quiz-next:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+  }
+  
+  .quiz-result {
+    text-align: center;
+    padding: 2rem;
+    display: none;
+  }
+  
+  .quiz-result.show {
+    display: block;
+  }
+  
+  .quiz-result h3 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: var(--primary);
+  }
+  
+  .quiz-result p {
+    font-size: 1.2rem;
+    color: var(--gray);
+    margin-bottom: 2rem;
+  }
+  
+  /* Music Player */
+  .music-player {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: white;
+    border-radius: 50px;
+    padding: 1rem;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    z-index: 100;
+  }
+  
+  .music-toggle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--gradient);
+    color: white;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+  }
+  
+  .music-toggle:hover {
+    transform: scale(1.1);
+  }
+  
+  .music-info {
+    display: none;
+    flex-direction: column;
+  }
+  
+  .music-info.show {
+    display: flex;
+  }
+  
+  .music-title {
+    font-weight: 600;
+    color: var(--dark);
+  }
+  
+  .music-artist {
+    font-size: 0.875rem;
+    color: var(--gray);
+  }
+  
+  /* Footer */
+  footer {
+    background: var(--dark);
+    color: white;
+    padding: 3rem 0 1rem;
+  }
+  
+  .footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .footer-section h3 {
+    margin-bottom: 1rem;
+    color: white;
+  }
+  
+  .footer-section p,
+  .footer-section a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-section a:hover {
+    color: white;
+  }
+  
+  .social-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .social-links a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+  }
+  
+  .social-links a:hover {
+    background: var(--primary);
+    transform: translateY(-3px);
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.5);
+  }
+  
+  /* Toast Notification */
+  .toast {
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: var(--dark);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    box-shadow: var(--card-shadow);
+    opacity: 0;
+    transition: all 0.3s ease;
+    z-index: 3000;
+  }
+  
+  .toast.show {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .nav-links {
+      display: none;
+    }
+    
+    .mobile-menu {
+      display: flex;
+    }
+    
+    .timeline::before {
+      left: 30px;
+    }
+    
+    .timeline-item {
+      padding-left: 80px;
+      padding-right: 0;
+      justify-content: flex-start;
+    }
+    
+    .timeline-item:nth-child(even) {
+      padding-left: 80px;
+    }
+    
+    .timeline-dot {
+      left: 20px !important;
+      right: auto !important;
+    }
+    
+    .timeline-year {
+      left: -60px !important;
+      right: auto !important;
+    }
+    
+    .gallery-grid {
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    
+    .messages-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .music-player {
+      bottom: 1rem;
+      right: 1rem;
+      left: 1rem;
+      justify-content: center;
+    }
+    
+    .music-info {
+      display: none !important;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .hero-title {
+      font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+      font-size: 1.2rem;
+    }
+    
+    .countdown-container {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+    
+    .countdown-value {
+      font-size: 2rem;
+    }
+    
+    .gallery-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+<!-- Navigation -->
+<nav id="navbar">
+  <div class="nav-container">
+    <div class="logo">
+      <i class="fas fa-birthday-cake"></i>
+      Shubham's Day
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#countdown">Countdown</a></li>
+      <li><a href="#timeline">Journey</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#messages">Messages</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+    </ul>
+    <div class="mobile-menu" onclick="toggleMobileMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="floating-element floating-1">🎈</div>
+  <div class="floating-element floating-2">🎉</div>
+  <div class="floating-element floating-3">🎂</div>
+  <div class="hero-content">
+    <h1 class="hero-title">Happy Birthday Shubham!</h1>
+    <p class="hero-subtitle">Celebrating another year of amazing memories and achievements</p>
+    <div class="hero-date">
+      <i class="fas fa-calendar"></i>
+      January 08, 2026
+    </div>
+    <div class="hero-buttons">
+      <a href="#messages" class="btn btn-primary">
+        <i class="fas fa-envelope"></i>
+        Leave a Message
+      </a>
+      <a href="#gallery" class="btn btn-secondary">
+        <i class="fas fa-images"></i>
+        View Gallery
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Photo Gallery</h2>
+      <p class="section-subtitle">Capturing moments that tell your beautiful story</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" onclick="openLightbox('https://i.ibb.co/3yYzDzhZ/20240501-173406.jpg')">
+        <img src="https://i.ibb.co/3yYzDzhZ/20240501-173406.jpg" alt="Shubham's Photo">
+        <div class="gallery-overlay">
+          <p class="gallery-caption">Take it Easy</p>
+        
+        </div>
+      <div class="gallery-item gallery-upload" onclick="uploadPhoto()">
+        <i class="fas fa-cloud-upload-alt"></i>
+        <p>Upload Your Photo</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Messages Section -->
+<section class="messages" id="messages">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Birthday Wishes</h2>
+      <p class="section-subtitle">Share your love and warm wishes for Shubham</p>
+    </div>
+    <div class="message-form">
+      <form onsubmit="submitMessage(event)">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" required placeholder="Enter your name">
+        </div>
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" required placeholder="Write your birthday wish..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">
+          <i class="fas fa-paper-plane"></i>
+          Send Message
+        </button>
+      </form>
+    </div>
+    <div class="messages-grid" id="messagesGrid">
+      <!-- Messages will be added here -->
+    </div>
+  </div>
+</section>
+
+<!-- Quiz Section -->
+<section class="quiz" id="quiz">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">How Well Do You Know Shubham?</h2>
+      <p class="section-subtitle">Test your knowledge about the birthday star!</p>
+    </div>
+    <div class="quiz-container">
+      <div id="quizContent">
+        <div class="quiz-question" id="questionText">Loading question...</div>
+        <div class="quiz-options" id="optionsContainer">
+          <!-- Options will be added here -->
+        </div>
+        <div class="quiz-progress">
+          <span class="quiz-score" id="quizScore">Score: 0/0</span>
+          <button class="quiz-next" id="nextBtn" onclick="nextQuestion()" style="display: none;">Next Question</button>
+        </div>
+      </div>
+      <div class="quiz-result" id="quizResult">
+        <h3>Quiz Complete!</h3>
+        <p id="resultText">Your final score will appear here</p>
+        <button class="btn btn-primary" onclick="restartQuiz()">
+          <i class="fas fa-redo"></i>
+          Try Again
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>About This Celebration</h3>
+        <p>A special tribute to Shubham on their birthday, filled with love, memories, and good wishes from everyone who cares.</p>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <p><a href="#home">Home</a></p>
+        <p><a href="#gallery">Gallery</a></p>
+        <p><a href="#messages">Messages</a></p>
+        <p><a href="#quiz">Quiz</a></p>
+      </div>
+      <div class="footer-section">
+        <h3>Connect</h3>
+        <p>Share the birthday love on social media!</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Shubham's Birthday Celebration. Made with ❤️</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-content">
+    <span class="lightbox-close">&times;</span>
+    <img id="lightboxImage" src="" alt="Gallery Image">
+  </div>
+</div>
+
+<!-- Toast Notification -->
+<div class="toast" id="toast"></div>
+
+<!-- Hidden file input -->
+<input type="file" id="fileInput" accept="image/*" style="display: none;" onchange="handleFileUpload(event)">
+
+<!-- Audio -->
+<audio id="birthdayMusic" loop>
+  <source src="https://assets.mixkit.co/music/preview/mixkit-happy-birthday-to-you-443.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+
+<!-- Music Player -->
+<div class="music-player">
+  <button class="music-toggle" onclick="toggleMusic()">
+    <i class="fas fa-music" id="musicIcon"></i>
+  </button>
+  <div class="music-info" id="musicInfo">
+    <span class="music-title">Birthday Song</span>
+    <span class="music-artist">Celebration Mix</span>
+  </div>
+</div>
+
+<script>
+// Initialize
+let messages = JSON.parse(localStorage.getItem('birthdayMessages')) || [];
+let currentQuestion = 0;
+let score = 0;
+let selectedOption = null;
+
+// Quiz Questions
+const quizQuestions = [
+  {
+    question: "What is Shubham's favorite color?",
+    options: ["Black", "Red", "Green", "Purple"],
+    correct: 1
+  },
+  {
+    question: "What is Shubham's favorite hobby?",
+    options: ["Reading", "Gaming", "Cooking", "Traveling"],
+    correct: 2
+  },
+  {
+    question: "What is Shubham's dream destination?",
+    options: ["Thailand", "Patna", "Himachal", "Singapur"],
+    correct: 3
+  },
+  {
+    question: "What is Shubham's favorite food?",
+    options: ["Pizza", "Burger", "Pasta", "Sushi"],
+    correct: 3
+  },
+  {
+    question: "What is Shubham's favorite movie genre?",
+    options: ["Action", "Comedy", "Drama", "Sci-Fi"],
+    correct: 1
+  }
+];
+
+// Navbar scroll effect
+window.addEventListener('scroll', function() {
+  const navbar = document.getElementById('navbar');
+  if (window.scrollY > 50) {
+    navbar.classList.add('scrolled');
+  } else {
+    navbar.classList.remove('scrolled');
+  }
+});
+
+// Countdown Timer
+function updateCountdown() {
+  const now = new Date();
+  const currentYear = now.getFullYear();
+  let birthday = new Date(currentYear, 0, 8); // January 8th
+  
+  if (now > birthday) {
+    birthday = new Date(currentYear + 1, 0, 8);
+  }
+  
+  const diff = birthday - now;
+  
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+  
+  document.getElementById('days').textContent = String(days).padStart(2, '0');
+  document.getElementById('hours').textContent = String(hours).padStart(2, '0');
+  document.getElementById('minutes').textContent = String(minutes).padStart(2, '0');
+  document.getElementById('seconds').textContent = String(seconds).padStart(2, '0');
+}
+
+setInterval(updateCountdown, 1000);
+updateCountdown();
+
+// Timeline Animation
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -100px 0px'
+};
+
+const observer = new IntersectionObserver(function(entries) {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('show');
+    }
+  });
+}, observerOptions);
+
+document.querySelectorAll('.timeline-item').forEach(item => {
+  observer.observe(item);
+});
+
+// Gallery Lightbox
+function openLightbox(imageSrc) {
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImage = document.getElementById('lightboxImage');
+  lightboxImage.src = imageSrc;
+  lightbox.classList.add('active');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+  const lightbox = document.getElementById('lightbox');
+  lightbox.classList.remove('active');
+  document.body.style.overflow = 'auto';
+}
+
+// Photo Upload
+function uploadPhoto() {
+  document.getElementById('fileInput').click();
+}
+
+function handleFileUpload(event) {
+  const file = event.target.files[0];
+  if (file) {
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      const galleryGrid = document.getElementById('galleryGrid');
+      const uploadItem = galleryGrid.querySelector('.gallery-upload');
+      
+      const newItem = document.createElement('div');
+      newItem.className = 'gallery-item';
+      newItem.onclick = function() { openLightbox(e.target.result); };
+      newItem.innerHTML = `
+        <img src="${e.target.result}" alt="Uploaded Photo">
+        <div class="gallery-overlay">
+          <p class="gallery-caption">New Memory</p>
+        </div>
+      `;
+      
+      galleryGrid.insertBefore(newItem, uploadItem);
+      showToast('Photo uploaded successfully!');
+    };
+    reader.readAsDataURL(file);
+  }
+}
+
+// Messages
+function submitMessage(event) {
+  event.preventDefault();
+  
+  const name = document.getElementById('name').value;
+  const message = document.getElementById('message').value;
+  
+  const messageObj = {
+    name: name,
+    message: message,
+    time: new Date().toLocaleString()
+  };
+  
+  messages.unshift(messageObj);
+  localStorage.setItem('birthdayMessages', JSON.stringify(messages));
+  
+  displayMessages();
+  
+  // Clear form
+  document.getElementById('name').value = '';
+  document.getElementById('message').value = '';
+  
+  showToast('Message sent successfully!');
+}
+
+function displayMessages() {
+  const messagesGrid = document.getElementById('messagesGrid');
+  messagesGrid.innerHTML = '';
+  
+  messages.slice(0, 6).forEach(msg => {
+    const messageCard = document.createElement('div');
+    messageCard.className = 'message-card';
+    messageCard.innerHTML = `
+      <div class="message-header">
+        <div class="message-avatar">${msg.name.charAt(0).toUpperCase()}</div>
+        <div class="message-info">
+          <div class="message-name">${msg.name}</div>
+          <div class="message-time">${msg.time}</div>
+        </div>
+      </div>
+      <div class="message-content">${msg.message}</div>
+    `;
+    messagesGrid.appendChild(messageCard);
+  });
+}
+
+// Quiz
+function loadQuestion() {
+  const question = quizQuestions[currentQuestion];
+  document.getElementById('questionText').textContent = `Question ${currentQuestion + 1}: ${question.question}`;
+  
+  const optionsContainer = document.getElementById('optionsContainer');
+  optionsContainer.innerHTML = '';
+  
+  question.options.forEach((option, index) => {
+    const optionDiv = document.createElement('div');
+    optionDiv.className = 'quiz-option';
+    optionDiv.onclick = function() { selectOption(index); };
+    optionDiv.innerHTML = `
+      <span class="quiz-option-letter">${String.fromCharCode(65 + index)}</span>
+      <span>${option}</span>
+    `;
+    optionsContainer.appendChild(optionDiv);
+  });
+  
+  document.getElementById('quizScore').textContent = `Score: ${score}/${currentQuestion}`;
+  document.getElementById('nextBtn').style.display = 'none';
+  selectedOption = null;
+}
+
+function selectOption(index) {
+  if (selectedOption !== null) return;
+  
+  selectedOption = index;
+  const options = document.querySelectorAll('.quiz-option');
+  options[index].classList.add('selected');
+  
+  setTimeout(() => {
+    if (index === quizQuestions[currentQuestion].correct) {
+      options[index].classList.add('correct');
+      score++;
+      showToast('Correct! 🎉');
+    } else {
+      options[index].classList.add('incorrect');
+      options[quizQuestions[currentQuestion].correct].classList.add('correct');
+      showToast('Not quite right. Try the next one!');
+    }
+    
+    document.getElementById('quizScore').textContent = `Score: ${score}/${currentQuestion + 1}`;
+    document.getElementById('nextBtn').style.display = 'block';
+  }, 500);
+}
+
+function nextQuestion() {
+  currentQuestion++;
+  
+  if (currentQuestion < quizQuestions.length) {
+    loadQuestion();
+  } else {
+    showQuizResult();
+  }
+}
+
+function showQuizResult() {
+  document.getElementById('quizContent').style.display = 'none';
+  document.getElementById('quizResult').classList.add('show');
+  
+  const percentage = (score / quizQuestions.length) * 100;
+  let resultText = '';
+  
+  if (percentage === 100) {
+    resultText = `Perfect score! You really know Shubham well! 🏆`;
+  } else if (percentage >= 80) {
+    resultText = `Excellent! You know Shubham very well! 🌟`;
+  } else if (percentage >= 60) {
+    resultText = `Good job! You know Shubham quite well! 👍`;
+  } else {
+    resultText = `Nice try! There's always more to learn about Shubham! 📚`;
+  }
+  
+  document.getElementById('resultText').textContent = `${resultText} You scored ${score} out of ${quizQuestions.length}.`;
+}
+
+function restartQuiz() {
+  currentQuestion = 0;
+  score = 0;
+  selectedOption = null;
+  
+  document.getElementById('quizContent').style.display = 'block';
+  document.getElementById('quizResult').classList.remove('show');
+  
+  loadQuestion();
+}
+
+// Music Player
+let musicPlaying = false;
+const music = document.getElementById('birthdayMusic');
+
+function toggleMusic() {
+  const musicIcon = document.getElementById('musicIcon');
+  const musicInfo = document.getElementById('musicInfo');
+  
+  if (musicPlaying) {
+    music.pause();
+    musicIcon.className = 'fas fa-music';
+    musicInfo.classList.remove('show');
+    musicPlaying = false;
+  } else {
+    // Play music with user interaction
+    music.play().then(() => {
+      musicIcon.className = 'fas fa-pause';
+      musicInfo.classList.add('show');
+      musicPlaying = true;
+    }).catch(error => {
+      console.error('Music playback failed:', error);
+      showToast('Click again to play music');
+      // If autoplay fails, try again on next click
+      musicPlaying = false;
+    });
+  }
+}
+
+// Toast Notification
+function showToast(message) {
+  const toast = document.getElementById('toast');
+  toast.textContent = message;
+  toast.classList.add('show');
+  
+  setTimeout(() => {
+    toast.classList.remove('show');
+  }, 3000);
+}
+
+// Mobile Menu
+function toggleMobileMenu() {
+  const navLinks = document.querySelector('.nav-links');
+  if (navLinks.style.display === 'flex') {
+    navLinks.style.display = 'none';
+  } else {
+    navLinks.style.display = 'flex';
+    navLinks.style.position = 'absolute';
+    navLinks.style.top = '100%';
+    navLinks.style.left = '0';
+    navLinks.style.right = '0';
+    navLinks.style.background = 'white';
+    navLinks.style.flexDirection = 'column';
+    navLinks.style.padding = '1rem';
+    navLinks.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
+  }
+}
+
+// Initialize on load
+document.addEventListener('DOMContentLoaded', function() {
+  displayMessages();
+  loadQuestion();
+  
+  // Add some initial messages if none exist
+  if (messages.length === 0) {
+    messages = [
+      {
+        name: "Family",
+        message: "Happy Birthday to our amazing Shubham! May all your dreams come true!",
+        time: new Date().toLocaleString()
+      },
+      {
+        name: "Best Friend",
+        message: "Cheers to another year of adventures together! You're the best!",
+        time: new Date().toLocaleString()
+      }
+    ];
+    localStorage.setItem('birthdayMessages', JSON.stringify(messages));
+    displayMessages();
+  }
+});
+
+// Smooth scroll for navigation links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start'
+      });
+    }
+  });
+});
+</script>
+</body>
+  </html>
